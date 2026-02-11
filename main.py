@@ -41,5 +41,5 @@ predict = lr.predict(X)
 loss = lr.rmse(predict.reshape(-1, 1), np.array(y).reshape(-1, 1))
 
 print(f'Calculated weights {lr.weights}\n')
-print(predict[:10].reshape(-1, 1))
+print(predict[:30].reshape(-1, 1))
 print(f'Total loss is: {loss} USD off')
